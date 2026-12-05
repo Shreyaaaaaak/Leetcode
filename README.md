@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0509-fibonacci-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Shreyaaaaaak/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/Shreyaaaaaak/Leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [1201-ugly-number-iii](https://github.com/Shreyaaaaaak/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Recursion
 |  |
 | ------- |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1201-ugly-number-iii](https://github.com/Shreyaaaaaak/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Matrix
 |  |
 | ------- |
@@ -160,4 +162,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Shreyaaaaaak/Leetcode/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Shreyaaaaaak/Leetcode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Shreyaaaaaak/Leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Shreyaaaaaak/Leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Shreyaaaaaak/Leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Shreyaaaaaak/Leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
