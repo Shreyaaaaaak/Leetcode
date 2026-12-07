@@ -1,4 +1,5 @@
-SELECT EmployeeUNI.unique_id, Employees.name
-FROM employees
-LEFT JOIN EmployeeUNI
-    ON employees.id = EmployeeUNI.id ;
+# Write your MySQL query statement below
+select unique_id , name
+from EmployeeUNI 
+right join Employees 
+    on EmployeeUNI.id = Employees.id
