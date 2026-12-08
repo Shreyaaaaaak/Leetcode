@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0050-powx-n) |
+| [0202-happy-number](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0202-happy-number) |
 | [0326-power-of-three](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0509-fibonacci-number) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0443-string-compression) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0217-contains-duplicate) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shreyaaaaaak/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
@@ -206,4 +209,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Shreyaaaaaak/Leetcode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
