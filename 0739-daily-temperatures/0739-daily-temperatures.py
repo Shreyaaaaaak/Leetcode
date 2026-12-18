@@ -7,4 +7,4 @@ class Solution:
                 prev_day = stack.pop()
                 answer[prev_day] = i - prev_day
             stack.append(i)
-        return answer                
+        return answer                    
